@@ -24,14 +24,32 @@ const setCanonical = (href) => {
   el.setAttribute("href", href);
 };
 
+const STRUCTURED_DATA_ID = "page-structured-data";
+
+const setStructuredData = (schema) => {
+  let el = document.getElementById(STRUCTURED_DATA_ID);
+  if (!schema) {
+    el?.remove();
+    return;
+  }
+  if (!el) {
+    el = document.createElement("script");
+    el.id = STRUCTURED_DATA_ID;
+    el.type = "application/ld+json";
+    document.head.appendChild(el);
+  }
+  el.textContent = JSON.stringify(schema);
+};
+
 // This is a client-rendered SPA with no server-side rendering, so these
 // updates only ever run after JS executes. Google's crawler runs JS and
-// indexes the result fine, and the browser tab/title updates correctly —
-// but a bot that scrapes a link without executing JS (Twitter, Discord,
-// Slack, iMessage) still only ever sees index.html's static tags, not
-// these per-page ones. Fixing that for real needs prerendering or an
-// edge function keyed on user-agent, not a client-side hook like this.
-export const useSEO = ({ title, description, path = "/", image, type = "website" }) => {
+// indexes the result fine, and the browser tab/title updates correctly.
+// A bot that scrapes a link without executing JS (Twitter, Discord, Slack,
+// iMessage) never sees any of this though — that's what the root
+// `middleware.js` handles separately, by detecting those bots and
+// returning pre-rendered tags for just the one route (/products/:slug)
+// where a wrong preview actually matters.
+export const useSEO = ({ title, description, path = "/", image, type = "website", schema }) => {
   useEffect(() => {
     const fullTitle = title ? `${title} — Harshit Sharmaa` : "Harshit Sharmaa";
     const desc = description || "Web3 for six years. AI lately. Still not in a lane.";
@@ -56,6 +74,8 @@ export const useSEO = ({ title, description, path = "/", image, type = "website"
     setMeta("name", "twitter:description", desc);
     setMeta("name", "twitter:image", img);
 
+    setStructuredData(schema);
+
     // Restore the site-wide defaults on unmount so navigating away (e.g.
     // back to "/") doesn't leave a product's title/description behind.
     return () => {
@@ -70,6 +90,7 @@ export const useSEO = ({ title, description, path = "/", image, type = "website"
       setMeta("name", "twitter:title", "Harshit Sharmaa");
       setMeta("name", "twitter:description", "Web3 for six years. AI lately. Still not in a lane.");
       setMeta("name", "twitter:image", DEFAULT_IMAGE);
+      setStructuredData(null);
     };
-  }, [title, description, path, image, type]);
+  }, [title, description, path, image, type, schema]);
 };

@@ -6,6 +6,7 @@ import { styles } from "../styles";
 import { products, visibleProducts } from "../constants";
 import { useChatContext } from "../context/ChatContext";
 import { useSEO } from "../hooks/useSEO";
+import { buildProductSchema } from "../lib/structuredData";
 
 const LINK_LABELS = {
   website: "Website",
@@ -45,6 +46,7 @@ const ProductDetail = () => {
     description: product?.tagline,
     path: `/products/${slug}`,
     image: product?.image,
+    schema: product ? buildProductSchema(product, `https://harshitsharmaa.com/products/${slug}`) : undefined,
   });
 
   // An unknown slug (typo'd URL, a product that's been removed) or a

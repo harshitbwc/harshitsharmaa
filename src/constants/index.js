@@ -171,7 +171,7 @@ export const products = [
     gif: "",
     video: "https://youtu.be/TDZrIHv3bRU",
     description:
-      "Every Hardhat developer has pasted a private key into .env and hoped it never got committed. hardhat-airsign removes that step. One command starts a local signing server with a React UI, and the plugin adds a RemoteSigner (a custom ethers v6 signer) to your scripts. Deploy scripts send unsigned transactions to the server, the browser shows them, and your wallet signs and sends them.\n\nBeyond signing, the UI works as a small dev console: a runner for tasks and scripts, a panel for reading and writing deployed contracts, and wallet-proxied RPC, so no Alchemy or Infura key is needed.\n\nPublished on npm as an ESM-only package, with the built signing UI bundled inside it. MIT licensed, currently at v3.0.0 — v2.x stays available for projects still on Hardhat 2.\n\nAccepted as an official Hardhat community plugin, listed on Hardhat's own community plugins page alongside the rest of the vetted ecosystem.",
+      "hardhat-airsign is a Hardhat plugin that lets you deploy and interact with smart contracts without ever putting a private key in .env. Every Hardhat developer has pasted a key in there at some point and hoped it never got committed; this removes that step entirely. One command starts a local signing server with a React UI, and the plugin adds a RemoteSigner (a custom ethers v6 signer) to your scripts. Deploy scripts send unsigned transactions to the server, the browser shows them, and your wallet signs and sends them.\n\nBeyond signing, the UI works as a small dev console: a runner for tasks and scripts, a panel for reading and writing deployed contracts, and wallet-proxied RPC, so no Alchemy or Infura key is needed.\n\nPublished on npm as an ESM-only package, with the built signing UI bundled inside it. MIT licensed, currently at v3.0.0 — v2.x stays available for projects still on Hardhat 2.\n\nAccepted as an official Hardhat community plugin, listed on Hardhat's own community plugins page alongside the rest of the vetted ecosystem.",
     features: [
       "Official Hardhat community plugin — reviewed and accepted onto Hardhat's own community plugins list.",
       "No private keys on the dev machine — it only ever sees unsigned transactions and tx hashes. Signing happens in the wallet.",
@@ -230,7 +230,7 @@ export const products = [
     gif: "",
     video: "https://raw.githubusercontent.com/harshitbwc/ExDisplay/main/docs/assets/launch.mp4",
     description:
-      "ExDisplay turns an Android tablet into a touch-enabled second display for your Mac over a simple USB cable. Free, open source, and no extra hardware.\n\nMost Macs can only drive one external monitor, and tablets can't act as monitors on their own. ExDisplay fixes both.\n\nPlug in an Android tablet and your Mac sees a brand-new screen. Drag windows onto it, keep a chat or a music player in view, or park your reference docs beside your work. It's a true extra display, not a mirror, and it works alongside the monitor you already have.\n\nTouch works the way you'd expect from a trackpad: tap to click, drag to move things, two fingers to scroll, three fingers to flip between desktops. Everything travels over the cable, so there's no Wi-Fi setup, no account, and nothing leaves your computer.",
+      "ExDisplay is a free, open-source Mac app that turns an Android tablet into a touch-enabled second display over a simple USB cable. No extra hardware needed.\n\nMost Macs can only drive one external monitor, and tablets can't act as monitors on their own. ExDisplay fixes both.\n\nPlug in an Android tablet and your Mac sees a brand-new screen. Drag windows onto it, keep a chat or a music player in view, or park your reference docs beside your work. It's a true extra display, not a mirror, and it works alongside the monitor you already have.\n\nTouch works the way you'd expect from a trackpad: tap to click, drag to move things, two fingers to scroll, three fingers to flip between desktops. Everything travels over the cable, so there's no Wi-Fi setup, no account, and nothing leaves your computer.",
     features: [
       "A real extended display, not a mirror",
       "Works alongside your existing monitors",
@@ -287,7 +287,7 @@ export const products = [
     gif: "https://raw.githubusercontent.com/harshitbwc/claude-usage-bar/main/docs/assets/promo.gif",
     video: "https://raw.githubusercontent.com/harshitbwc/claude-usage-bar/main/docs/assets/promo.mp4",
     description:
-      "A tiny Mac menu-bar widget that shows how much Claude you've used, so you stop getting cut off mid-thought. A little coral bar sits in your menu bar and fills up as you use Claude, and turns red when you're close to the edge.\n\nClick it to see your 5-hour and weekly limits and when each one resets. The numbers match Claude's own usage page exactly, with no guesswork. It's tiny, quiet and free, and it can start at login so it's always there.\n\nFree and open source under MIT, currently at v1.0.",
+      "Claude Usage Bar is a tiny Mac menu-bar widget that shows how much Claude you've used, so you stop getting cut off mid-thought. A little coral bar sits in your menu bar and fills up as you use Claude, and turns red when you're close to the edge.\n\nClick it to see your 5-hour and weekly limits and when each one resets. The numbers match Claude's own usage page exactly, with no guesswork. It's tiny, quiet and free, and it can start at login so it's always there.\n\nFree and open source under MIT, currently at v1.0.",
     features: [
       "A live usage bar, right in your menu bar",
       "5-hour and weekly limits, with reset countdowns",
@@ -359,7 +359,7 @@ export const products = [
     gif: "",
     video: "",
     description:
-      "Clippooor takes a long video and turns it into a steady stream of short-form content. Upload a file or paste a YouTube link. Clippooor cuts it into vertical clips, adds captions and a call-to-action, and posts them to YouTube Shorts and Instagram Reels at the times you choose.\n\nEach brand gets its own channel with its own accounts and schedule. You set it up once, and it keeps your pages active without you editing or posting by hand.",
+      "Clippooor is a tool that turns one long video into a steady stream of short-form content. Upload a file or paste a YouTube link, and it cuts the video into vertical clips, adds captions and a call-to-action, and posts them to YouTube Shorts and Instagram Reels at the times you choose.\n\nEach brand gets its own channel with its own accounts and schedule. You set it up once, and it keeps your pages active without you editing or posting by hand.",
     features: [
       "Upload a video or paste a YouTube link",
       "Auto-clipped into vertical, social-ready parts",
@@ -424,7 +424,7 @@ export const products = [
     gif: "",
     video: "/products/onchainaura/demo.mp4",
     description:
-      "OnchainAura reads a wallet's history on Base and turns it into a single \"Aura Score.\" Paste an address or connect a wallet, and you get a retro-styled score reveal with sound and a burst animation. You can share the result card on X.\n\nOnchainAura gamifies your onchain activity. It pulls a wallet's ERC-20 holdings from Moralis, portfolio data and 30-day changes from Zerion, and transaction history from Basescan. From that it works out wallet age, transaction frequency, token quality (spam tokens, verified contracts, security scores), holding concentration, and portfolio distribution. It combines these into one score.\n\nThe UI is a nostalgic retro-browser theme with meme popups, loader sounds, and a confetti-style \"aura burst.\" Users can export their score card as an image, pin it to IPFS via Pinata, and share it on X.",
+      "OnchainAura is a web3 app that reads a wallet's history on Base and turns it into a single, shareable \"Aura Score.\" Paste an address or connect a wallet, and you get a retro-styled score reveal with sound and a burst animation. You can share the result card on X.\n\nOnchainAura gamifies your onchain activity. It pulls a wallet's ERC-20 holdings from Moralis, portfolio data and 30-day changes from Zerion, and transaction history from Basescan. From that it works out wallet age, transaction frequency, token quality (spam tokens, verified contracts, security scores), holding concentration, and portfolio distribution. It combines these into one score.\n\nThe UI is a nostalgic retro-browser theme with meme popups, loader sounds, and a confetti-style \"aura burst.\" Users can export their score card as an image, pin it to IPFS via Pinata, and share it on X.",
     features: [
       "One-tap Aura Score from a pasted address or a connected wallet",
       "Pulls real wallet data — ERC-20 holdings, portfolio value and 30-day change, full transaction history",
@@ -467,7 +467,7 @@ export const products = [
     gif: "",
     video: "",
     description:
-      "Fortune Caster turns a daily bit of luck into a small ritual. Tap to break open a fortune cookie, reveal a message meant just for you, and share it with your friends on Farcaster. The cookies are rendered in 3D, with a soft glowing atmosphere and light animations that make each crack feel satisfying. It's built mobile-first, so it opens inside the Farcaster app and is ready in seconds.",
+      "Fortune Caster is a Farcaster mini app that turns a daily bit of luck into a small ritual. Tap to break open a fortune cookie, reveal a message meant just for you, and share it with your friends on Farcaster. The cookies are rendered in 3D, with a soft glowing atmosphere and light animations that make each crack feel satisfying. It's built mobile-first, so it opens inside the Farcaster app and is ready in seconds.",
     features: [
       "Interactive 3D fortune cookies with a satisfying crack animation",
       "A fresh fortune with every cookie",
@@ -502,7 +502,7 @@ export const products = [
     gif: "",
     video: "https://raw.githubusercontent.com/harshitbwc/what-are-the-odds/main/public/hero.mp4",
     description:
-      "A social betting app where anyone can turn \"bet you can't…\" into a real wager. Post a bet, let others pick Yes or No, and winners get paid automatically.\n\n\"What are the odds?\" turns everyday dares and predictions into friendly wagers. You post a bet, and others back it or fade it with a Yes or No. When it's over, the creator closes it and winners claim their payout. The money sits in a smart contract on Base, so nobody has to chase a friend for what they're owed. It has a mobile-first feed, a personal dashboard to track your bets and winnings, and a short rules page.\n\nIt's like TikTok for bets. Swipe up and a new bet appears, with Yes and No right there. Put money on it in a tap, then keep scrolling. It's a simple scroll app and there's nothing to learn.\n\nWe all say \"bet you can't…\" a dozen times a day. Most of those deals are verbal agreements, and verbal agreements lead to arguments. Web3 fits this problem, because the bet goes on-chain and the money is handled in crypto. It's easy, it's fun, and nobody has to chase anyone.",
+      "What Are the Odds is a social betting app where anyone can turn \"bet you can't…\" into a real wager. Post a bet, let others pick Yes or No, and winners get paid automatically.\n\n\"What are the odds?\" turns everyday dares and predictions into friendly wagers. You post a bet, and others back it or fade it with a Yes or No. When it's over, the creator closes it and winners claim their payout. The money sits in a smart contract on Base, so nobody has to chase a friend for what they're owed. It has a mobile-first feed, a personal dashboard to track your bets and winnings, and a short rules page.\n\nIt's like TikTok for bets. Swipe up and a new bet appears, with Yes and No right there. Put money on it in a tap, then keep scrolling. It's a simple scroll app and there's nothing to learn.\n\nWe all say \"bet you can't…\" a dozen times a day. Most of those deals are verbal agreements, and verbal agreements lead to arguments. Web3 fits this problem, because the bet goes on-chain and the money is handled in crypto. It's easy, it's fun, and nobody has to chase anyone.",
     features: [
       "Create a bet in seconds with a plain-text description",
       "Scroll a live feed, one bet per screen, and back Yes or No",
@@ -556,7 +556,7 @@ export const products = [
     gif: "",
     video: "",
     description:
-      "Most AI chatbots fall apart the moment you ask them something web3-specific — a contract address, a failed transaction, what a particular function call actually did. Pether.AI is a GPT-backed assistant built just for that: paste a tx hash, a wallet, or a contract, and it explains what happened in plain English, not etherscan hex.\n\nUnder the hood it pulls the real on-chain data first (decoded calldata, logs, token transfers) and only then hands it to the model, so answers are grounded in what actually happened on-chain instead of the model guessing from training data. It also keeps a running thread per wallet or contract, so you can ask follow-up questions without re-pasting context every time.",
+      "Pether.AI is a GPT-backed assistant that answers the web3-specific questions general chatbots fall apart on — a contract address, a failed transaction, what a particular function call actually did. Paste a tx hash, a wallet, or a contract, and it explains what happened in plain English, not etherscan hex.\n\nUnder the hood it pulls the real on-chain data first (decoded calldata, logs, token transfers) and only then hands it to the model, so answers are grounded in what actually happened on-chain instead of the model guessing from training data. It also keeps a running thread per wallet or contract, so you can ask follow-up questions without re-pasting context every time.",
     features: [
       "Paste a tx hash or wallet and get a plain-English explanation of what happened",
       "Decodes contract calls and event logs before the model ever sees them, so answers are grounded in real on-chain data",
