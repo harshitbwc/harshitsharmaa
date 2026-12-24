@@ -633,7 +633,7 @@ export const products = [
 export const visibleProducts = products.filter((p) => !p.hidden);
 
 export const socials = {
-  email: "blockchainworld911@gmail.com",
+  email: "me@harshitsharmaa.com",
   twitter: "https://x.com/harshxeth_",
   instagram: "https://instagram.com/blockchainworldco",
   github: "https://github.com/harshitbwc",

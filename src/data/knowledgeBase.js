@@ -29,7 +29,7 @@ export const positioning =
 export const alsoInto = "Cinema, philosophy, and longevity.";
 
 export const contact = {
-  email: "blockchainworld911@gmail.com",
+  email: "me@harshitsharmaa.com",
   twitter: "https://x.com/harshxeth_",
 };
 
